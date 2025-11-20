@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IKRAAN COMPANY | Online Shop</title>
+
+  <style>
+    * {
+      margin: 0; padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f7f7f7;
+      color: #222;
+    }
+
+    header {
+      background: #ff69b4;
+      color: #fff;
+      padding: 20px 10px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      background: #fff;
+      padding: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      list-style: none;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-weight: bold;
+      color: #ff1493;
+    }
+
+    .hero {
+      background: #ffe4f1;
+      padding: 40px;
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+      color: #ff1493;
+    }
+
+    .container {
+      width: 90%;
+      margin: 30px auto;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .card h3 {
+      margin: 10px 0;
+      color: #ff1493;
+    }
+
+    .card button {
+      margin-top: 8px;
+      background: #ff1493;
+      border: none;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+    /* Foomka Dalabka */
+    #order-form {
+      background: #ffe4f1;
+      padding: 30px 20px;
+      margin: 40px auto 60px;
+      border-radius: 10px;
+      width: 90%;
+      max-width: 500px;
+      box-shadow: 0 2px 10px rgba(255, 20, 147, 0.3);
+    }
+
+    #order-form h2 {
+      color: #ff1493;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    #order-form label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      color: #ff1493;
+    }
+
+    #order-form input[type="text"],
+    #order-form input[type="tel"],
+    #order-form select,
+    #order-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+      font-family: Arial, sans-serif;
+    }
+
+    #order-form textarea {
+      resize: vertical;
+    }
+
+    #order-form button {
+      background: #ff1493;
+      color: #fff;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+      width: 100%;
+      font-size: 16px;
+      transition: background 0.3s;
+    }
+
+    #order-form button:hover {
+      background: #e0137d;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #ff69b4;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  IKRAAN COMPANY 💖
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#products">Alaabooyinka</a></li>
+    <li><a href="#order-form">Dalbo</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  IKRAAN COMPANY – Dukaanka Haweenka Ugaarka Ah 💕  
+  Boomatooyin, Carfiso, Make-up & Quruxda Haweenka.
+</section>
+
+<div class="container" id="products">
+  <h2 style="color:#ff1493; margin-bottom:15px;">Alaabooyinka</h2>
+
+  <div class="products">
+
+    <!-- Boomatoyin -->
+    <div class="card">
+      <img src="https://i.postimg.cc/kM2bHMvf/Bomato.jpg" alt="Boomato Qurux Badan" />
+      <h3>Boomato Qurux Badan</h3>
+      <p>Dharka haweenka ee casriga ah.</p>
+      <a href="https://wa.me/252613674093?text=Waxaan%20rabaa%20Boomato">
+        <button>Dalbo</button>
+      </a>
+    </div>
+
+    <!-- Carfiso -->
+    <div class="card">
+      <img src="https://i.postimg.cc/HnFsGgH6/umula.jpg" alt="Carfiso Haween" />
+      <h3>Carfiso Haween</h3>
+      <p>Udgoon tayo sare leh oo raaxo leh.</p>
+      <a href="https://wa.me/252613674093?text=Waxaan%20rabaa%20Carfiso">
+        <button>Dalbo</button>
+      </a>
+    </div>
+
+    <!-- Makeup -->
+    <div class="card">
+      <img src="https://i.postimg.cc/8k76Ykmw/Make_uo.jpg" alt="Make-up Set" />
+      <h3>Make-up Set</h3>
+      <p>Qurxin tayo sare leh oo isla socda.</p>
+      <a href="https://wa.me/252613674093?text=Waxaan%20rabaa%20Makeup">
+        <button>Dalbo</button>
+      </a>
+    </div>
+
+    <!-- Bag -->
+    <div class="card">
+      <img src="https://i.postimg.cc/851bv22t/9fa94a34ca949f53b7299826cfd87ab6.jpg" alt="Handbag Fashion" />
+      <h3>Handbag Fashion</h3>
+      <p>Boorsooyin casri ah oo tayo sare leh.</p>
+      <a href="https://wa.me/252613674093?text=Waxaan%20rabaa%20Bac">
+        <button>Dalbo</button>
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<!-- Foomka Dalabka -->
+<section id="order-form">
+  <h2>Foomka Dalabka</h2>
+  <form action="https://formspree.io/f/yourformid" method="POST">
+    <label for="name">Magacaaga:</label>
+    <input type="text" id="name" name="name" required placeholder="Magacaaga buuxa" />
+
+    <label for="phone">Lambarka Taleefanka:</label>
+    <input type="tel" id="phone" name="phone" required pattern="[0-9+ ]{7,15}" placeholder="+252 6XXXXXXXX" />
+
+    <label for="product">Alaabta La Rabo:</label>
+    <select id="product" name="product" required>
+      <option value="">-- Xulo Alaabta --</option>
+      <option value="Boomato Qurux Badan">Boomato Qurux Badan</option>
+      <option value="Carfiso Haween">Carfiso Haween</option>
+      <option value="Make-up Set">Make-up Set</option>
+      <option value="Handbag Fashion">Handbag Fashion</option>
+    </select>
+
+    <label for="message">Fariin Dheeraad ah:</label>
+    <textarea id="message" name="message" rows="3" placeholder="Haddii aad rabto wax faahfaahin ah ku qor halkan..."></textarea>
+
+    <button type="submit">Dir Dalabka</button>
+  </form>
+</section>
+
+<footer>
+  © 2025 – IKRAAN COMPANY | Dalbo WhatsApp: 252613674093
+</footer>
+
+</body>
+</html>
